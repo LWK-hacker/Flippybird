@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bird Coin Arena</title>
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:#0f172a;
+color:white;
+overflow-x:hidden;
+}
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px;
+background:#111827;
+position:sticky;
+top:0;
+}
+nav a{
+text-decoration:none;
+color:white;
+margin-left:15px;
+}
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:radial-gradient(circle,#1e3a8a,#020617);
+}
+.hero h2{
+font-size:60px;
+margin-bottom:10px;
+animation:float 2s infinite alternate;
+}
+.hero p{
+font-size:20px;
+max-width:700px;
+}
+.mainBtn,.btn{
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+padding:15px 35px;
+border-radius:14px;
+text-decoration:none;
+color:white;
+margin-top:20px;
+font-weight:bold;
+transition:0.3s;
+display:inline-block;
+}
+.mainBtn:hover,.btn:hover{
+transform:scale(1.08);
+box-shadow:0 0 20px #00c6ff;
+}
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+padding:40px;
+}
+.card{
+background:#1e293b;
+padding:30px;
+border-radius:20px;
+text-align:center;
+transition:0.3s;
+}
+.card:hover{
+transform:translateY(-8px);
+}
+@keyframes float{
+from{transform:translateY(0px)}
+to{transform:translateY(-10px)}
+}
+</style>
+</head>
+<body class="landing">
+
+<nav>
+<h1>🐦 Bird Coin Arena</h1>
+<div>
+<a href="login.html">Login</a>
+<a href="signup.html" class="btn">Signup</a>
+</div>
+</nav>
+
+<section class="hero">
+<h2>Play Bird Game & Earn Coins</h2>
+<p>Collect coins, beat high scores and withdraw rewards.</p>
+<a href="signup.html" class="mainBtn">Get Started</a>
+</section>
+
+<section class="features">
+<div class="card">🎮 Hard Bird Gameplay</div>
+<div class="card">💰 Coin Rewards</div>
+<div class="card">🏆 Daily Leaderboard</div>
+<div class="card">⚡ Fast Withdrawals</div>
+</section>
+
+<script>
+console.log('Bird Coin Arena Loaded');
+</script>
+<script>
+function signup(){
+alert('Account Created Successfully');
+window.location='home.html';
+}
+</script>
+</body>
+</html>
